@@ -1,0 +1,35 @@
+body {
+  background-color: #fdfaf5;
+  font-family: 'Georgia', serif;
+  color: #3e3e3e;
+}
+
+.navbar {
+  background-color: #3b2f2f !important;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #f5f0e1 !important;
+  font-weight: 600;
+}
+
+.nav-link:hover {
+  color: #d4af37 !important; /* Gold */
+}
+
+.btn-primary {
+  background-color: #d4af37;
+  border-color: #d4af37;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #c19c2e;
+}
+
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
